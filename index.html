@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nukkad Chai – Fresh Chai, Delivered Hot</title>
+  <meta name="description" content="Nukkad Chai brings street-corner chai to your door in 20 minutes.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="logo">Nukkad<span>Chai</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#features">Why Us</a>
+      <a href="#menu">Menu</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact" class="btn btn-small">Order Now</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <h1>Street-corner chai, at your door in <span id="counter">20</span> minutes.</h1>
+        <p>Brewed fresh with real ginger, elaichi and full-fat milk. No powders, no shortcuts.</p>
+        <div class="hero-buttons">
+          <a href="#menu" class="btn">See the menu</a>
+          <a href="#contact" class="btn btn-outline">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="cup">
+          <div class="steam s1"></div><div class="steam s2"></div><div class="steam s3"></div>
+          <div class="cup-body"></div>
+          <div class="cup-handle"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section" id="features">
+      <h2>Why people keep ordering</h2>
+      <div class="grid">
+        <article class="card reveal">
+          <h3>Brewed on order</h3>
+          <p>Your chai is made after you order, never held in a flask for hours.</p>
+        </article>
+        <article class="card reveal">
+          <h3>Delivered hot</h3>
+          <p>Insulated bottles keep every cup hot until it reaches you.</p>
+        </article>
+        <article class="card reveal">
+          <h3>Fair price</h3>
+          <p>Cups start at ₹25. Free delivery above ₹199.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="section alt" id="menu">
+      <h2>Today's menu</h2>
+      <div class="filters" id="filters">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="chai">Chai</button>
+        <button class="chip" data-filter="snack">Snacks</button>
+      </div>
+      <div class="grid" id="menuGrid">
+        <article class="card item" data-type="chai"><h3>Masala Chai</h3><p>Ginger, elaichi, black pepper.</p><strong>₹25</strong></article>
+        <article class="card item" data-type="chai"><h3>Kesar Chai</h3><p>Saffron strands, slow-simmered milk.</p><strong>₹45</strong></article>
+        <article class="card item" data-type="chai"><h3>Tulsi Kadha Chai</h3><p>Tulsi, mulethi and honey.</p><strong>₹35</strong></article>
+        <article class="card item" data-type="snack"><h3>Bun Maska</h3><p>Soft pav, salted butter.</p><strong>₹40</strong></article>
+        <article class="card item" data-type="snack"><h3>Khari Biscuit</h3><p>Crisp, flaky, made for dipping.</p><strong>₹30</strong></article>
+        <article class="card item" data-type="snack"><h3>Vada Pav</h3><p>Hot vada, garlic chutney.</p><strong>₹30</strong></article>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section" id="reviews">
+      <h2>What customers say</h2>
+      <div class="slider">
+        <blockquote class="slide active">“Tastes exactly like the chai from my college tapri.” <cite>Riya, Vasai</cite></blockquote>
+        <blockquote class="slide">“It arrived hot, even during the rains.” <cite>Aman, Virar</cite></blockquote>
+        <blockquote class="slide">“The Kesar Chai is worth every rupee.” <cite>Neha, Nalasopara</cite></blockquote>
+        <div class="slider-controls">
+          <button id="prev" aria-label="Previous review">‹</button>
+          <button id="next" aria-label="Next review">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section alt" id="contact">
+      <h2>Place an order or ask us anything</h2>
+      <form class="form" id="contactForm" novalidate>
+        <label for="name">Name</label>
+        <input id="name" type="text" placeholder="Your name">
+        <small class="error" id="nameErr"></small>
+
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="you@example.com">
+        <small class="error" id="emailErr"></small>
+
+        <label for="msg">Message</label>
+        <textarea id="msg" rows="4" placeholder="What would you like to order?"></textarea>
+        <small class="error" id="msgErr"></small>
+
+        <button type="submit" class="btn">Send message</button>
+        <p class="success" id="success" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Nukkad Chai. Made as Task 1 – Responsive Landing Page.</p>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
